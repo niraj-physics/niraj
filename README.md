@@ -1,22 +1,16 @@
 # Physics 
 
-- Classical Physics 
--- Landau and Lifshitz Volume 1 , [my notes](https://www.dropbox.com/scl/fi/nv936ebp2upgjw7oky91v/Classical-Physics_261008_233205.pdf?rlkey=by60ocos63227ybolugxekxpb&st=6jfhb1m7&dl=0)
-
--- V Arnold 
--- V Balakrishnan Lectures on Classical Physics 
-
-- Quantum Mechanics 
--- Steven Weinberg Lecture on Quantum Mechanics 
--- Landau and Lifshitz Quantum Mechanics (Non Relativistic)
--- P. A. M Dirac principle of Quantum Mechanics 
--- V Balakrishnan Lectures on Quantum Mechanics 
-
 - Fluid Mechanics 
 -- Landau and Lifshitz Fluid Mechanics 
+-- Prof Anubhav Roy lectures 
+-- Stefan Pope Turbulent Flow 
+
 
 - Mathematical Physics 
 -- Arfken Weber and Harris
+-- Prof. V balakrishnan Lectures on Mathematical Physics
+
+Research interests : Quantum Fluids , Superfluidity , Quantum Turbulence 
 
 # Scientific Computing
 
