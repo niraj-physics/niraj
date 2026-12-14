@@ -5,9 +5,6 @@
 -- Prof Anubhav Roy lectures 
 -- Stefan Pope Turbulent Flow 
 
-- Statistical Physics 
-
-
 - Mathematical Physics 
 -- Arfken Weber and Harris
 -- Prof. V balakrishnan Lectures on Mathematical Physics
