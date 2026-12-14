@@ -1,34 +1,31 @@
 # Physics 
 
-- Fluid Mechanics 
--- Landau and Lifshitz Fluid Mechanics 
--- Prof Anubhav Roy lectures 
--- Stefan Pope Turbulent Flow 
+1.  Fluid Mechanics 
+ - Landau and Lifshitz Fluid Mechanics 
+ - Prof Anubhav Roy lectures 
+ - Stefan Pope Turbulent Flow 
 
-- Mathematical Physics 
--- Arfken Weber and Harris
--- Prof. V balakrishnan Lectures on Mathematical Physics
+2. Mathematical Physics 
+    - Arfken Weber and Harris
+    - Prof. V balakrishnan Lectures on Mathematical Physics
 
 Research interests : Quantum Fluids , Superfluidity , Quantum Turbulence 
 
 # Scientific Computing
 
-- Programming Language 
--- C
--- C++ : A tour of CPP , Peter Gottschling, Discovering Modern C++: 
+1. Programming Language 
+- C
+- C++ : A tour of CPP , Peter Gottschling, Discovering Modern C++: 
 > only use required feature of C++
 
-- Plotting Library
--- gnuplot
--- Paraview
+2. Plotting Library
+- gnuplot
 
-- HPC
--- Shared Memmory(OPENMP) and Distributed Memmory(MPI) : Viktor Eijkhout 
--- GPU Computing : [CS6023](https://www.cse.iitm.ac.in/~rupesh/teaching/gpu/jul26/) 
+3. HPC
+- Shared Memmory(OPENMP) and Distributed Memmory(MPI) : Viktor Eijkhout 
+- GPU Computing : [CS6023](https://www.cse.iitm.ac.in/~rupesh/teaching/gpu/jul26/) 
 
-- Finite Element Method 
--- Wolfgang Bangerth Videos based on deal.II
--- [Umichigan Lecture Resources](https://open.umich.edu/find/open-educational-resources/engineering/introduction-finite-element-methods)
+- [Finite Element Method]
 
 - Data Driven Science 
 -- Steven Brunton and Nathan Kutz, Data-driven science and engineering 
