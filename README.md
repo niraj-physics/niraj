@@ -25,7 +25,7 @@ Research interests : Quantum Fluids , Superfluidity , Quantum Turbulence
 - Shared Memmory(OPENMP) and Distributed Memmory(MPI) : Viktor Eijkhout 
 - GPU Computing : [CS6023](https://www.cse.iitm.ac.in/~rupesh/teaching/gpu/jul26/) 
 
-- [Finite Element Method]
+- [Finite Element Method](https://github.com/niraj-physics/niraj/blob/main/FEM.md)
 
 - Data Driven Science 
 -- Steven Brunton and Nathan Kutz, Data-driven science and engineering 
