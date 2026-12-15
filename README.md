@@ -9,7 +9,6 @@
     - Arfken Weber and Harris
     - Prof. V balakrishnan Lectures on Mathematical Physics
 
-Research interests : Quantum Fluids , Superfluidity , Quantum Turbulence 
 
 # Scientific Computing
 
