@@ -8,7 +8,8 @@
 2. Mathematical Physics 
     - Arfken Weber and Harris
     - Prof. V balakrishnan Lectures on Mathematical Physics
-
+      
+Research Topics : Quantum Fluids , Bose-Einstein Condensates , Turbulence
 
 # Scientific Computing
 
