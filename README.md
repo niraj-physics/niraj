@@ -9,7 +9,6 @@
     - Arfken Weber and Harris
     - Prof. V balakrishnan Lectures on Mathematical Physics
       
-3. Electrodynamics of Continues media - Landau and Lifshitz
    
 # Scientific Computing
 
