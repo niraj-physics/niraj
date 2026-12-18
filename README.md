@@ -9,8 +9,8 @@
     - Arfken Weber and Harris
     - Prof. V balakrishnan Lectures on Mathematical Physics
       
-Research Topics : Quantum Fluids , Bose-Einstein Condensates , Turbulence
-
+3. Electrodynamics of Continues media - Landau and Lifshitz
+   
 # Scientific Computing
 
 - Programming Language 
