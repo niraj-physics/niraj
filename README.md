@@ -13,7 +13,7 @@
 # Scientific Computing
 
 - Programming Language 
-    - C
+    - C : Kernighan and Ritchie 
     - C++ : A tour of CPP , Peter Gottschling, Discovering Modern C++: 
         > only use required feature of C++
 
