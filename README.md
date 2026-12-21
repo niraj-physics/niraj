@@ -9,9 +9,8 @@
     - Arfken Weber and Harris
     - Prof. V balakrishnan Lectures on Mathematical Physics
       
-3. Electrodynamics of Continuous Media , Landau and Lifshitz
-
 Landau Lifshitz, Feynman lectures
+
 # Scientific Computing
 
 - Programming Language 
