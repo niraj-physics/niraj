@@ -17,6 +17,10 @@ Landau Lifshitz, Feynman lectures
     - C : Kernighan and Ritchie 
     - C++ : A tour of CPP , Peter Gottschling, Discovering Modern C++: 
         > only use required feature of C++
+- Editor : Vim/Nvim
+     - :Tutor , vimtutor
+     - [learn x in y minutes](https://learnxinyminutes.com/lua/)
+     - help lua-guide , html [link](https://neovim.io/doc/user/lua-guide/)
 
 - Plotting Library
     - gnuplot
