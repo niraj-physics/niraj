@@ -21,7 +21,10 @@ Landau Lifshitz, Feynman lectures
      - :Tutor , vimtutor
      - [learn x in y minutes](https://learnxinyminutes.com/lua/)
      - help lua-guide , html [link](https://neovim.io/doc/user/lua-guide/)
-- Build Systems , CMake [Book](https://crascit.com/wp-content/uploads/2026/01/ProfessionalCMake_22nd_Edition_GettingStarted.pdf)
+- Build Systems
+     - CMake [Tutorial](https://cmake.org/cmake/help/latest/guide/tutorial/index.html)
+     - CMake [Book](https://crascit.com/wp-content/uploads/2026/01/ProfessionalCMake_22nd_Edition_GettingStarted.pdf)
+     
 - Plotting Library
     - gnuplot
     - paraview
