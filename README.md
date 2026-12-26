@@ -9,7 +9,7 @@
     - Arfken Weber and Harris
     - Prof. V balakrishnan Lectures on Mathematical Physics
       
-Landau Lifshitz, Feynman lectures
+Landau Lifshitz, Feynman lectures all volumes , Principal of Quantum Mechanics Dirac
 
 # Scientific Computing
 
