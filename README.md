@@ -36,6 +36,3 @@ Landau Lifshitz, Feynman lectures
 - [Finite Element Method](https://github.com/niraj-physics/niraj/blob/main/FEM.md)
      - [Notes Prof Bangerth based on deal.II](https://www.dropbox.com/scl/fi/wb84f87tvo6p5htb7zy6k/FEM-DealII_261218_021710.pdf?rlkey=8imab4xycbsjr7juf3uxswb76&st=yy5f2a8v&dl=0)
      - [Notes Prof Garikipati](https://www.dropbox.com/scl/fi/9ijboj6b6vlajjoa2jil1/FEM-prof-Garikipati_261215_205205.pdf?rlkey=hvlctxpe44uqfdzchhfk8bxiq&st=a1fl6y3p&dl=0)
-- Data Driven Science 
-    - Steven Brunton and Nathan Kutz, Data-driven science and engineering 
-    - Deep Learning in Mechanics, libtorch
